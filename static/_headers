@@ -6,6 +6,11 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
+# TEMPORARY while this is a test copy on pdxc-site.netlify.app: asks search engines not to
+# list it. DELETE THESE TWO LINES when pdxcommons.com points to Netlify (go-live).
+/*
+  X-Robots-Tag: noindex, nofollow
+
 # Files with a content hash in their name never change, so browsers can keep them for a year.
 /_app/immutable/*
   Cache-Control: public, max-age=31536000, immutable

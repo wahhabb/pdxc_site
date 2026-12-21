@@ -66,6 +66,13 @@ Most people asking for changes are not technical: explain in plain English, no j
     20 deploys a month.
 11. Before finishing: `npm run check` (0 errors) and `npm run build` must pass.
 
+## Before go-live
+
+- `static/_headers` has a temporary `X-Robots-Tag: noindex, nofollow` line so search engines don't
+  list the test copy at pdxc-site.netlify.app. Netlify headers can't be limited to one domain, so
+  **delete those two lines (`/*` and the `X-Robots-Tag` line under it) when pdxcommons.com moves to Netlify**, or the real site will vanish from search.
+- Turn on email notifications for the contact form in Netlify (Forms → Form notifications).
+
 ## Known content notes
 
 - Section sidebars come from `nav.js`. The Resale section has its own `sidebar:` list (it shows
