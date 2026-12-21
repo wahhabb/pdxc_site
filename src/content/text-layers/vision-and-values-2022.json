@@ -1,0 +1,115 @@
+{
+	"width": 2550,
+	"height": 3300,
+	"note": "Text lines over the poster picture, in pixels of a 2550x3300 page (300 dpi). Made from the PDF text layer.",
+	"lines": [
+		{
+			"text": "PDX Commons Vision and Values",
+			"box": [577, 146, 1977, 221]
+		},
+		{
+			"text": "Approved 9/18/2022",
+			"box": [1028, 274, 1520, 332]
+		},
+		{
+			"text": "Vision:",
+			"box": [1148, 421, 1400, 488]
+		},
+		{
+			"text": "We are a 55+ Cohousing COMMUNITY of adventurous adults",
+			"box": [431, 548, 2120, 612]
+		},
+		{
+			"text": "who choose to explore aging together in a vibrant urban space",
+			"box": [423, 636, 2126, 700]
+		},
+		{
+			"text": "with respect, compassion, laughter, and friendship.",
+			"box": [581, 723, 1966, 787]
+		},
+		{
+			"text": "Values:",
+			"box": [1143, 854, 1405, 921]
+		},
+		{
+			"text": "COMMUNICATION: Speak honestly with kindness to one another. Listen with",
+			"box": [150, 1032, 2370, 1091]
+		},
+		{
+			"text": "curiosity to understand. Respectfully honor our differences.",
+			"box": [377, 1109, 1852, 1169]
+		},
+		{
+			"text": "OPENNESS: Welcome and value each person’s voice. Bring courage to support",
+			"box": [150, 1267, 2350, 1326]
+		},
+		{
+			"text": "vulnerability and transparency. Embrace the inevitability of change as we age.",
+			"box": [376, 1344, 2319, 1404]
+		},
+		{
+			"text": "MATURITY: Live responsibly and follow through on commitments. Be forgiving",
+			"box": [150, 1500, 2289, 1560]
+		},
+		{
+			"text": "of self and others. Assume positive intent and avoid blaming. Acknowledge hurts",
+			"box": [377, 1578, 2303, 1638]
+		},
+		{
+			"text": "and be willing to heal them.",
+			"box": [377, 1656, 1048, 1715]
+		},
+		{
+			"text": "MERRIMENT: Have fun together! Share in celebrations, meals, and spontaneous",
+			"box": [150, 1787, 2378, 1847]
+		},
+		{
+			"text": "gatherings.",
+			"box": [377, 1865, 643, 1924]
+		},
+		{
+			"text": "UNITY: Honor that our community is not only united by friendship and goodwill,",
+			"box": [150, 1988, 2403, 2048]
+		},
+		{
+			"text": "but also by a deeper heart connection. We express this in our commitment to",
+			"box": [378, 2066, 2307, 2125]
+		},
+		{
+			"text": "reach consensus about what is in the community’s best interest.",
+			"box": [379, 2143, 1958, 2202]
+		},
+		{
+			"text": "NURTURE ACCORD: Express appreciation and practice generosity.",
+			"box": [150, 2279, 2082, 2339]
+		},
+		{
+			"text": "Seek creative and inclusive solutions when differing views arise.",
+			"box": [378, 2356, 1974, 2416]
+		},
+		{
+			"text": "INTERDEPENDENCE: Actively support one another’s health and safety.",
+			"box": [150, 2504, 2162, 2564]
+		},
+		{
+			"text": "Participate in improving our community, neighborhood, and the greater environ-",
+			"box": [380, 2582, 2322, 2642]
+		},
+		{
+			"text": "ment. Welcome and treat kindly each other’s visiting guests and loved ones.",
+			"box": [379, 2660, 2206, 2720]
+		},
+		{
+			"text": "TREASURE: Be active stewards of the earth. Use our financial resources wisely",
+			"box": [150, 2808, 2349, 2867]
+		},
+		{
+			"text": "to support the function, beauty, and long-term sustainability of our shared home.",
+			"box": [376, 2885, 2388, 2945]
+		},
+		{
+			"text": "YES! Nurture yourself and others. Embrace life. Spread joy.",
+			"box": [150, 3082, 1829, 3142]
+		}
+	]
+}

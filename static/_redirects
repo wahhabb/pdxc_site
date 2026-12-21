@@ -1,0 +1,73 @@
+# Netlify redirects: old WordPress addresses -> new ones.
+# Format: <old path>  <new path>  301
+# Keeps old links, bookmarks, search results and printed QR codes working.
+
+/home                /                 301
+/index.php           /                 301
+/about               /about-pdx        301
+/contact-us          /contact          301
+/feed                /                 301
+/wp-admin/*          /                 301
+/wp-login.php        /                 301
+
+# Old WordPress pages that weren't rebuilt (decided Dec 2026): send visitors to the closest page.
+/openhouse           /take-our-tour        301
+/open-house          /take-our-tour        301
+/open-house-2022     /take-our-tour        301
+/info                /                     301
+/getclicks           /                     301
+/oldhome-1           /                     301
+/read-me             /                     301
+/404-2               /                     301
+/history             /about-pdx            301
+/urban-cohousing     /about-pdx            301
+/membership          /resale               301
+/members-gallery     /our-members          301
+/old-our-members     /our-members          301
+/blog                /living-in-cohousing  301
+/2018-7-30-four-months-in-what-have-i-learned       /living-in-cohousing  301
+/2018-7-30-expectations-upon-moving-into-cohousing  /living-in-cohousing  301
+/category/*          /                     301
+/rl_gallery/*        /                     301
+
+# Important Documents: the PDFs moved from WordPress uploads to /documents
+/wp-content/uploads/2022/07/Declaration-PDX-Commons-Condominiums-00434364-8xC624A.pdf  /documents/declaration-pdx-commons-condominiums.pdf  301
+/wp-content/uploads/2022/07/Articles-of-Incorporation-PDX-Commons-HOA-00440536-2xC624A-Dec2015.pdf  /documents/articles-of-incorporation-pdx-commons-hoa-dec2015.pdf  301
+/wp-content/uploads/2022/07/Annual-Operating-Budget-and-Contingency-Procedure.pdf  /documents/annual-operating-budget-and-contingency-procedure.pdf  301
+/wp-content/uploads/2022/07/Authorization-to-Borrow-from-Reserve-Accounts.pdf  /documents/authorization-to-borrow-from-reserve-accounts.pdf  301
+/wp-content/uploads/2022/07/Bylaws-PDX-Cohousing-00436330-9xC624A.pdf  /documents/bylaws-pdx-cohousing.pdf  301
+/wp-content/uploads/2022/07/Capital-Reserve-Assets-Investment-House-Agreement.pdf  /documents/capital-reserve-assets-investment-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Capitalization-HA.pdf  /documents/capitalization-ha.pdf  301
+/wp-content/uploads/2022/07/Care-House-Agreement.pdf  /documents/care-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Collections-Resolution-signed.pdf  /documents/collections-resolution-signed.pdf  301
+/wp-content/uploads/2022/07/Common-Meal-Procedure.pdf  /documents/common-meal-procedure.pdf  301
+/wp-content/uploads/2022/07/2017-Conflict-House-Agreement.pdf  /documents/2017-conflict-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Craft-Exercise-Room-Procedure-2017.pdf  /documents/craft-exercise-room-procedure-2017.pdf  301
+/wp-content/uploads/2022/07/Decision-Making-Process-and-Governance-Documents-HA.pdf  /documents/decision-making-process-and-governance-documents-ha.pdf  301
+/wp-content/uploads/2022/07/Donation-Contribution-House-Agreement-7-15-18.pdf  /documents/donation-contribution-house-agreement-7-15-18.pdf  301
+/wp-content/uploads/2022/07/FINAL-Reserve-Study_6.5.2020-.pdf  /documents/final-reserve-study-6-5-2020.pdf  301
+/wp-content/uploads/2022/07/Firearms-House-Agreement-2017-02.pdf  /documents/firearms-house-agreement-2017-02.pdf  301
+/wp-content/uploads/2022/07/Gift_Loan-Procedure-.pdf  /documents/gift-loan-procedure.pdf  301
+/wp-content/uploads/2022/07/Guest-Room-HA-2020-09-20.pdf  /documents/guest-room-ha-2020-09-20.pdf  301
+/wp-content/uploads/2022/07/Guest-Room-Procedures-2017.pdf  /documents/guest-room-procedures-2017.pdf  301
+/wp-content/uploads/2022/07/Org-chart-3.28.21.pdf  /documents/org-chart-3-28-21.pdf  301
+/wp-content/uploads/2022/07/Organizational-Structure-House-Agreement.pdf  /documents/organizational-structure-house-agreement.pdf  301
+/wp-content/uploads/2024/01/Participation-House-Agreement-10-22-23.pdf  /documents/participation-house-agreement-10-22-23.pdf  301
+/wp-content/uploads/2024/01/Participation-Procedure_2023_12.pdf  /documents/participation-procedure-2023-12.pdf  301
+/wp-content/uploads/2022/07/Pathway-to-CoW-.pdf  /documents/pathway-to-cow.pdf  301
+/wp-content/uploads/2022/07/People-Rights-Responsibilities-House-Agreement.pdf  /documents/people-rights-responsibilities-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Pet-House-Ageement.pdf  /documents/pet-house-ageement.pdf  301
+/wp-content/uploads/2022/07/Private-Unit-Modifications-2017-04.pdf  /documents/private-unit-modifications-2017-04.pdf  301
+/wp-content/uploads/2022/07/Resale-Procedure.pdf  /documents/resale-procedure.pdf  301
+/wp-content/uploads/2022/07/Resale-of-Private-Units-House-Agreement.pdf  /documents/resale-of-private-units-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Reserve-Assets-House-Agreement.pdf  /documents/reserve-assets-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Shared-Meals-House-Agreement.pdf  /documents/shared-meals-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Smoking-Vaping-House-Agreement-2018-09.pdf  /documents/smoking-vaping-house-agreement-2018-09.pdf  301
+/wp-content/uploads/2022/07/Special-Project-Account-Funding-Procedure.pdf  /documents/special-project-account-funding-procedure.pdf  301
+/wp-content/uploads/2022/07/Treasury-Procedure-2020-2021.pdf  /documents/treasury-procedure-2020-2021.pdf  301
+/wp-content/uploads/2022/07/Vendor-Contracting-Requirements-HA.pdf  /documents/vendor-contracting-requirements-ha.pdf  301
+/wp-content/uploads/2022/07/Wait-List-Benefits-House-Agreement.pdf  /documents/wait-list-benefits-house-agreement.pdf  301
+/wp-content/uploads/2022/07/Waste-Managment-House-Agreement-.pdf  /documents/waste-managment-house-agreement.pdf  301
+
+# TODO before launch: decide what to do with old image links (/wp-content/uploads/...) that
+# may be used in past Mailchimp newsletters.

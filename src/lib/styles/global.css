@@ -1,0 +1,210 @@
+/* Site-wide styles. Colors and fonts match the WordPress (Astra) design, with a few
+   colors darkened slightly where the old ones didn't meet accessibility contrast rules. */
+
+:root {
+	/* Colors */
+	--c-header: #222e2e; /* header bar, dropdowns, bottom footer */
+	--c-footer: #324544; /* "Come Home to Community" band */
+	--c-footer-menu-bg: #eeeeee;
+	--c-menu-text: #e1e1e1;
+	--c-menu-accent: #8bc34a; /* active item in the phone menu */
+	--c-submenu-border: #c6d8c0;
+	--c-text: #202627;
+	--c-text-muted: #5d6668;
+	--c-heading: #427580; /* teal headings on the home page */
+	--c-link: #1f7499; /* was #2a8db4 — darkened to meet contrast rules */
+	--c-link-hover: #144f69;
+	--c-button: #4a7d2a; /* was #5c9735 — darkened to meet contrast rules */
+	--c-button-hover: #3b6621;
+	--c-border: #dddddd;
+	--c-field-bg: #fafafa;
+	--c-error: #b3261e;
+
+	/* Fonts (self-hosted, see +layout.svelte) */
+	--f-body: 'Assistant', system-ui, sans-serif;
+	--f-heading: 'Lato', system-ui, sans-serif;
+	--f-sidebar: 'Merriweather', Georgia, serif;
+
+	/* Layout (measured from the WordPress site) */
+	--content-width: 1156px; /* main content column */
+	--gutter: 20px; /* space at the screen edges when the window is narrower */
+
+	/* Type sizes, matching the Astra theme at its three breakpoints:
+	   computer (922px and wider), tablet (545-921px), phone (544px and narrower) */
+	--text-size: 23px;
+	--h1-size: 41px;
+	--h2-size: 32px;
+	--subtitle-size: 18px;
+	--sidebar-title-size: 32px;
+}
+
+@media (max-width: 921.98px) {
+	:root {
+		--text-size: 22.96px;
+		--h1-size: 48px;
+		--h2-size: 36px;
+		--subtitle-size: 28px;
+		--sidebar-title-size: 49px;
+	}
+}
+
+@media (max-width: 544.98px) {
+	:root {
+		--text-size: 21.43px;
+		--h1-size: 40px;
+		--h2-size: 32px;
+		--subtitle-size: 24px;
+	}
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	scroll-padding-top: 1rem;
+}
+
+body {
+	margin: 0;
+	font-family: var(--f-body);
+	font-size: var(--text-size);
+	line-height: 1.6;
+	color: var(--c-text);
+	background: #fff;
+	-webkit-font-smoothing: antialiased;
+}
+
+img,
+picture {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: var(--f-heading);
+	line-height: 1.3;
+	margin: 0 0 0.6em;
+	color: var(--c-text);
+}
+
+h1 {
+	font-size: var(--h1-size);
+	font-weight: 300;
+	line-height: 1.4;
+}
+
+h2 {
+	font-size: var(--h2-size);
+	font-weight: 400;
+}
+
+h3 {
+	font-size: 1.25rem;
+	font-weight: 400;
+}
+
+p {
+	margin: 0 0 1em;
+}
+
+a {
+	color: var(--c-link);
+	text-underline-offset: 0.15em;
+}
+
+a:hover {
+	color: var(--c-link-hover);
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+	outline: 3px solid #f2a900;
+	outline-offset: 2px;
+}
+
+.visually-hidden {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.container {
+	width: 100%;
+	max-width: calc(var(--content-width) + 2 * var(--gutter));
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.button {
+	display: inline-block;
+	padding: 15px 31px;
+	border: 0;
+	border-radius: 0;
+	background: var(--c-button);
+	color: #fff;
+	font-family: var(--f-body);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1;
+	text-transform: capitalize;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+@media (max-width: 921.98px) {
+	.button {
+		font-size: 19.9px;
+	}
+}
+
+@media (max-width: 544.98px) {
+	.button {
+		font-size: 18.37px;
+		padding: 11px 26px;
+	}
+}
+
+.button:hover {
+	background: var(--c-button-hover);
+	color: #fff;
+}
+
+/* Respect the visitor's "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+@media print {
+	header.site-header,
+	footer.site-footer,
+	.no-print {
+		display: none !important;
+	}
+	body {
+		font-size: 12pt;
+	}
+	a[href^='http']::after {
+		content: ' (' attr(href) ')';
+		font-size: 0.85em;
+	}
+}

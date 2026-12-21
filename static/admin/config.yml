@@ -1,0 +1,130 @@
+# Sveltia CMS settings. Editors change the same Markdown files Claude edits.
+backend:
+  name: github
+  repo: OWNER/pdxc-website # TODO: the community's GitHub organization/repository
+  branch: main
+
+media_folder: src/lib/images # photos uploaded here are optimized automatically at build time
+public_folder: '' # content refers to photos by file name only
+
+collections:
+  - name: home
+    label: Home page
+    files:
+      - name: home
+        label: Home page
+        file: src/content/home.md
+        fields:
+          - { name: title, label: Main heading }
+          - { name: description, label: Search/preview description, widget: text }
+          - name: slides
+            label: Rotating photos
+            widget: list
+            fields:
+              - { name: image, label: Photo, widget: image }
+              - { name: alt, label: Describe the photo (for screen readers) }
+          - { name: welcomeHeading, label: Welcome heading }
+          - { name: welcome, label: Welcome text, widget: markdown }
+          - name: links
+            label: Links under the welcome text
+            widget: list
+            fields:
+              - { name: label, label: Link text }
+              - { name: href, label: Address }
+          - name: cover
+            label: Photo band
+            widget: object
+            fields:
+              - { name: image, label: Photo, widget: image }
+              - { name: title, label: Large text }
+              - { name: subtitle, label: Smaller text }
+          - { name: whoHeading, label: '"Who we are" heading' }
+          - { name: who, label: '"Who we are" text', widget: markdown }
+          - name: gallery
+            label: Photo gallery
+            widget: list
+            fields:
+              - { name: image, label: Photo, widget: image }
+              - { name: alt, label: Describe the photo (for screen readers) }
+
+  - name: pages
+    label: Pages
+    folder: src/content/pages
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { name: title, label: Title }
+      - { name: metaTitle, label: 'Title in the browser tab, if different', required: false }
+      - { name: hideTitle, label: 'Hide the title (screen readers still hear it)', widget: boolean, required: false }
+      - { name: subtitle, label: Subtitle, required: false }
+      - { name: description, label: Search/preview description, widget: text }
+      - { name: hero, label: Header photo, widget: image, required: false }
+      - { name: heroAlt, label: Describe the header photo (leave empty if decorative), required: false }
+      - name: images
+        label: Photos below the text
+        widget: list
+        required: false
+        fields:
+          - { name: image, label: Photo, widget: image }
+          - { name: alt, label: Describe the photo }
+          - { name: caption, label: Caption, required: false }
+          - { name: width, label: Maximum width in pixels, widget: number, required: false }
+          - { name: position, label: Place, widget: select, options: [top, bottom], required: false }
+          - { name: align, label: Line up, widget: select, options: [center, left], required: false }
+          - { name: pdf, label: Link to a PDF of this picture, required: false }
+          - { name: pdfLabel, label: Text of the PDF link, required: false }
+          - { name: transcript, label: Full text of the picture (for screen readers), widget: markdown, required: false }
+          - { name: textLayer, label: Selectable text file for the picture (set up by Claude), required: false }
+      - { name: intro, label: Intro line (FAQs), widget: markdown, required: false }
+      - { name: body, label: Text, widget: markdown }
+      - name: gallery
+        label: "Photo gallery with captions (put a line '::: gallery' in the text where it goes)"
+        widget: list
+        required: false
+        fields:
+          - { name: image, label: Photo, widget: image }
+          - { name: alt, label: Describe the photo }
+          - { name: caption, label: Caption, required: false }
+      - name: videos
+        label: YouTube videos
+        widget: list
+        required: false
+        fields:
+          - { name: youtube, label: 'YouTube video id (the part after watch?v=)' }
+          - { name: title, label: Video title }
+      - name: members
+        label: Member profiles (Our Members)
+        widget: list
+        required: false
+        fields:
+          - { name: name, label: Names }
+          - { name: column, label: Column (1 or 2), widget: number }
+          - { name: photoSide, label: Photo side, widget: select, options: [left, right] }
+          - { name: photos, label: Photos, widget: image, multiple: true }
+          - { name: bio, label: Profile, widget: markdown }
+      - name: features
+        label: Photo tiles (Amenities)
+        widget: list
+        required: false
+        fields:
+          - { name: title, label: Heading }
+          - { name: subtitle, label: Smaller heading }
+          - { name: image, label: Photo, widget: image }
+          - { name: alt, label: Describe the photo }
+          - { name: text, label: Text, widget: markdown }
+      - name: documentGroups
+        label: Document groups (Important Documents)
+        widget: list
+        required: false
+        fields:
+          - { name: label, label: Group name }
+          - name: documents
+            label: Documents
+            widget: list
+            fields:
+              - { name: title, label: Link text }
+              - { name: file, label: 'PDF file name (in static/documents)' }
+      # Special-purpose fields used by some pages (listed so the editor keeps them when saving)
+      - { name: layout, label: Layout, widget: select, options: [default, contact, wide, members, features, documents], required: false }
+      - { name: heading, label: Heading (contact layout), required: false }
+      - { name: map, label: Address to show on a map, required: false }
